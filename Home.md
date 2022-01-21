@@ -21,6 +21,8 @@ animales …, pero el ser humano ha sabido
 construir las suyas para resolver sus
 necesidades.
 
+tipos de materiales
+
 1. Están compuestos por elementos simples unidos entre sí
 2. Resisten las fuerzas a las que está sometido sin destruirse
 3. Todas conservan su forma básica
