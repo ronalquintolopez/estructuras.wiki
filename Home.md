@@ -1,5 +1,6 @@
-estructuras
-que es una estructura 
+**estructuras**
+
+**definicion de estructuras**
 
 Una estructura es un conjunto de elemento unidos entre sí capaces de soportar los
 fuerzas que actúan sobre ella, con el objeto de conservar su forma.
@@ -21,18 +22,26 @@ animales …, pero el ser humano ha sabido
 construir las suyas para resolver sus
 necesidades.
 
-tipos de materiales
+**tipos de materiales**
 
-1. Están compuestos por elementos simples unidos entre sí
-2. Resisten las fuerzas a las que está sometido sin destruirse
-3. Todas conservan su forma básica
+naturales
+artificiales
 
-ejemplo (5)
+**5 ejemplos**
 
-1. Forjado
-2. Pilares
-3. Vigas
-4. Dintel
-5 - Arco
+**naturales**
 
+1. El esqueleto interno de los animales vertebrados (por ejemplo, el caballo).
+2. El esqueleto externo de los artrópodos (por ejemplo, la hormiga).
+3. El caparazón de un caracol.
+4. Una célula.
+5. Una telaraña
+
+**artificiales**
+
+1.Un edificio de apartamentos.
+2.Una tienda de campaña.
+3.Una turbina eólica.
+4.Una represa hidráulica.
+5.Un tinglado.
 
